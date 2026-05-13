@@ -82,11 +82,10 @@ Función que solicita dos números enteros al usuario, realiza la división y ma
 
 ## Reflexión personal
 
-El manejo de errores es una de las habilidades más importantes en el desarrollo de software profesional. Un programa que no controla sus excepciones es frágil: basta un dato inesperado del usuario o una condición no contemplada para que todo falle.
+El manejo de errores es una de las habilidades más importantes en el desarrollo de software. Un programa que no controla sus excepciones es frágil: basta un dato inesperado del usuario o una condición no contemplada para que todo falle.
 
 Aprender a usar `try`, `except`, `else` y `finally` me permitió entender que **los errores no son el fin del programa, sino situaciones que se pueden prever y resolver**. El bloque `finally` garantiza que los recursos (archivos, conexiones, etc.) siempre se liberen correctamente. Las excepciones personalizadas dan claridad al código y facilitan el diagnóstico cuando algo sale mal.
 
-En el mundo real, los programas interactúan con usuarios, bases de datos, archivos y redes, todos fuentes potenciales de errores. Prevenir y comunicar esos errores de forma amigable es la diferencia entre un software confiable y uno que frustra a quien lo usa.
 
 ## Cómo ejecutar
 
@@ -100,6 +99,3 @@ python ejemplos/01_try_except.py
 python reto/dividir_numeros.py
 ```
 
-En Linux o macOS puedes usar `python3` en lugar de `python` si tu sistema lo define así.
-
-**Requisitos:** Python 3.8 o superior. No se necesitan librerías externas.
